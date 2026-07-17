@@ -4,7 +4,7 @@ This repository provides the official implementation of the paper **"Multiscale 
 
 Below is the overall framework of the paper:  
 
-![Framework](https://github.com/CS-BIO/MolDr/framework.png)
+![Framework](https://github.com/CS-BIO/MolDr/blob/main/framework.jpg)
 
 ---
 
