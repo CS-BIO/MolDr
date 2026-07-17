@@ -4,7 +4,7 @@ This repository provides the official implementation of the paper **"Multiscale 
 
 Below is the overall framework of the paper:  
 
-![Framework](./figures/framework.png)
+![Framework](framework.png)
 
 ---
 
